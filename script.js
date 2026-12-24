@@ -20,7 +20,10 @@ for (const part of parts) {
 
   // 4. write on it
   item.textContent = `${part.name} - On Hand: ${part.onHand} - Minimum: ${part.minimum}`;
-
+  // Reorder Check
+  if (part.onHand <= part.minimum) {
+    item.textContent += " -REORDER";
+  }
   // 5. stick it on the page
   list.appendChild(item);
 }
