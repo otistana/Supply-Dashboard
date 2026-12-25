@@ -23,6 +23,13 @@ for (const part of parts) {
   // Reorder Check
   if (part.onHand <= part.minimum) {
     item.textContent += " -REORDER";
+    item.classList.add("low");
+  }
+  //Duplicate Check
+  const duplicate = parts.filter(p => p.name === part.name).length > 1;
+  if (duplicate) {
+    item.textContent += " -DUPLICATE";
+    item.classList.add("duplicate");
   }
   // 5. stick it on the page
   list.appendChild(item);
