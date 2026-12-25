@@ -34,3 +34,10 @@ for (const part of parts) {
   // 5. stick it on the page
   list.appendChild(item);
 }
+
+// Dark mode toggle
+const toggle = document.getElementById("dark-toggle");
+
+toggle.addEventListener("change", () => {
+  document.body.classList.toggle("dark", toggle.checked);
+});
