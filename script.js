@@ -13,7 +13,6 @@ console.log(parts);
 // 1. find the empty list on the page
 const list = document.querySelector("#parts-list");
 
-// 2. go through your parts, one at a time
 // Function to read and add new parts from the form
 function showParts() {
   list.innerHTML = "";
@@ -40,7 +39,8 @@ form.addEventListener("submit", (e) => {
   e.preventDefault();
   const name = document.getElementById("part-name").value;
   const quantity = parseInt(document.getElementById("part-quantity").value);
-  parts.push({ name, onHand: quantity, minimum: 0 });
+  const minimum = parseInt(document.getElementById("part-minimum").value);
+  parts.push({ name, onHand: quantity, minimum: minimum });
   showParts();
   form.reset();
 });
