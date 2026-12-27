@@ -1,6 +1,7 @@
 # Supply Dashboard
 ## Preview
-![Supply Dashboard showing parts flagged for reorder and duplicates](preview.png)(preview-dark.png)
+![Supply Dashboard showing parts flagged for reorder and duplicates](preview.png)
+![Supply Dashboard showing dark toggle](Preview-Dark.png) 
 
 
 When you open the site, you see an inventory list showing each part's name, how many are on hand and its minimum. It also tells you if a part needs to be reordered or is a duplicate.
