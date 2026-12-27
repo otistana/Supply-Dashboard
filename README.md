@@ -1,4 +1,5 @@
 # Supply Dashboard
+#[View Live Site](https://otistana.github.io/Supply-Dashboard/)
 ## Preview
 ![Supply Dashboard showing parts flagged for reorder and duplicates](Preview.png)
 ![Supply Dashboard showing dark toggle](Preview-Dark.png) 
